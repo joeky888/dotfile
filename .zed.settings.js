@@ -17,13 +17,13 @@
         "model": "gpt-6.2-sol",
         "fast-mode": false,
         "mode": "agent-full-access",
-        "reasoning_effort": "high",
+        "reasoning_effort": "medium",
       },
       "type": "registry",
     },
     "claude-acp": {
       "default_config_options": {
-        "effort": "high",
+        "effort": "medium",
         "model": "sonnet",
         "mode": "auto"
       },
