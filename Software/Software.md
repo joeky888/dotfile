@@ -225,6 +225,7 @@ Android
     * AdGuard extension or uBlock Origin
     * Bypass Paywalls Clean
     * Video Speed Controller for Android
+    * YouTube LiveChat Flusher (Danmaku Chat)
     * SponsorBlock
       * Intro -> Auto Skip
     * Violentmonkey
