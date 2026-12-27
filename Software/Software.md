@@ -230,7 +230,7 @@ Android
       * Intro -> Auto Skip
     * Violentmonkey
       * PTT Imgur Fix
-    * B站空降助手 (bilisponsorblock)
+    * BiliFlashDrop (我將如閃電般空降)
       * 无偿/自我推广 -> 自動跳過
       * 三连/订阅提醒 -> 自動跳過
       * 过场/开场动画 -> 自動跳過
@@ -414,7 +414,14 @@ iOS
 * VoiceTube Dictionary -- Offline Dictionary
 * UDictionary 有道詞典國際版 - Online Dictionary
 * Hiya - whoscall-like app for US
-* Orion browser - ublock origin + dark reader
+* Orion browser
+    * Settings -> Browsing -> Enable Background Audio -> Check
+    * Settings -> Websites -> Page Tweaks -> Dark Mode -> Check
+    * Extensions
+      * uBlock Origin Liteb
+      * Dark reader (This breaks a lot of websites)
+      * Sponsorblock for youtube
+      * BiliFlashDrop
 
 TinyOS - List of small OSes
 =====
